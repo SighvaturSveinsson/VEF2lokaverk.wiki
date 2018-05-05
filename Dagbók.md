@@ -1,2 +1,4 @@
 ### 3 Maí
-Setti upp ubuntu server á digital ocean og installaði flask á honum. Byjaði líka á heimasíðu.
+Setti upp ubuntu server á digital ocean og installaði flask á honum og byjaði á heimasíðu.
+### 5 Maí
+Hélt áfram með heimasíðu, byrjaði á database vinnslu og byrjaði á admin login kerfi.
