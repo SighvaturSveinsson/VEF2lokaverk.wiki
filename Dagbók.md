@@ -6,3 +6,5 @@ Hélt áfram með heimasíðu, byrjaði á database vinnslu og byrjaði á admin
 Hélt áfram með admin login og byrjaði á tilkynninga/blog síðu.
 ### 8 Maí
 Hélt áfram með blog/tilkynninga síðu og byrjaði að skoða hvernig væri hægt að uploada mynum.
+### 10 Maí
+Kláraði mynda upload og hélt áfram með database og contact info síðu.
