@@ -8,3 +8,5 @@ Hélt áfram með admin login og byrjaði á tilkynninga/blog síðu.
 Hélt áfram með blog/tilkynninga síðu og byrjaði að skoða hvernig væri hægt að uploada mynum.
 ### 10 Maí
 Kláraði mynda upload og hélt áfram með database og contact info síðu.
+### 12 Maí
+Kláraði að lagfæra síðuna(bug fixes,layout,css) og færði hana á DigitalOcean (http://178.62.8.167:5000/)
