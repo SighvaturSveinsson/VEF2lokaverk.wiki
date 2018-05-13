@@ -9,4 +9,4 @@ Hélt áfram með blog/tilkynninga síðu og byrjaði að skoða hvernig væri h
 ### 10 Maí
 Kláraði mynda upload og hélt áfram með database og contact info síðu.
 ### 12 Maí
-Kláraði að lagfæra síðuna(bug fixes,layout,css) og færði hana á DigitalOcean (http://178.62.8.167:5000/)
+Kláraði database,contact info og lagfærði/fínpússaði síðuna(bug fixes,layout,css) og færði hana á DigitalOcean (http://178.62.8.167:5000/)
