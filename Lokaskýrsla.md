@@ -1,6 +1,6 @@
 Yfirlit
 
-Fyrir admin testing:</br>
+Fyrir admin testing:<br>
 Username: admin<br>
 Password: admin
 
