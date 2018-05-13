@@ -1,13 +1,13 @@
 Yfirlit
 
-Fyrir admin testing:
-Username: admin
+Fyrir admin testing:</br>
+Username: admin<br>
 Password: admin
 
-Admin getur bara postað/breytt/eytt mynd, postum og contact info á síðuni.
+Admin getur bara postað/breytt/eytt mynd, postum og contact info á síðuni.<br>
 Setti líka inn nokkur posts sem dæmi um notkun.
 
-Ég var í veseni með Git Bash í tölvunni minni og gat ekki alltaf add/commit/pushað á Github 
+<p>Ég var í veseni með Git Bash í tölvunni minni og gat ekki alltaf add/commit/pushað á Github 
 þannig ég vann allt verkefnið locally clone-aði repositoryið aftur og pushaði svo á Github.
 
 Tutorials:
@@ -29,4 +29,4 @@ Contact info:
 Ætlaði að hafa aukaval "Other/Annað" í dropdown menu og þá kemur textabox sem þú getur skrifað í.
 
 Auka:
-Það hefði verið gaman að geta pinnað eitthvað post sem fyrsta postið og gera fært posts/contact info upp eða niður.
+Það hefði verið gaman að geta pinnað eitthvað post sem fyrsta postið og gera fært posts/contact info upp eða niður.</p>
