@@ -1,11 +1,32 @@
-Verkefnalýsing.
+Yfirlit
 
-Höfundar.
+Fyrir admin testing:
+Username: admin
+Password: admin
 
-Tæknileg atriði sem viðkemur uppsetningu, stillingar, söfn.
+Admin getur bara postað/breytt/eytt mynd, postum og contact info á síðuni.
+Setti líka inn nokkur posts sem dæmi um notkun.
 
-Greiningar, hannanir, lýsingar og skýringar á afurð.
+Ég var í veseni með Git Bash í tölvunni minni og gat ekki alltaf add/commit/pushað á Github 
+þannig ég vann allt verkefnið locally clone-aði repositoryið aftur og pushaði svo á Github.
 
-Tutorials og aðrar heimildir.
+Tutorials:
+Ég studdist mikið við Flask Megatutorial en skoðaði líka w3schools.com þegar ég lenti í veseni með CSS og HTML og Google-aði ef eitthvað virkaði ekki eitthvað.
 
-Samantekt. Hvernig tókst til. Hver væru næstu skref, ókláruð virkni, endurbætur osfrv.
+Samantekt:
+Verkefnið tóskt vel miðað við hvað ég byrjaði seint og mér fannst gaman að vinna að því þegar ég var byrjaður á því en var latur að byrja.
+
+Ókláruð virkni:
+
+Heimasíða:
+Ætlaði að reyna að nota fyrsta IDið í Post töfluni sem textann á heimasíðu til að þurfa ekki 
+að gera annað table eða hard-kóða texta á síðuna en lenti í veseni með það þegar kom að því að reyna breyta textanum.
+
+Myndir:
+Ætlaði að hafa myndasöfn(galleries) og mismunandi teguna mynda í hverju safni og ætlaði að eyða myndunum á serverinum líka ekki bara linkunum þegar ýtt er á eyða mynd.
+
+Contact info:
+Ætlaði að hafa aukaval "Other/Annað" í dropdown menu og þá kemur textabox sem þú getur skrifað í.
+
+Auka:
+Það hefði verið gaman að geta pinnað eitthvað post sem fyrsta postið og gera fært posts/contact info upp eða niður.
